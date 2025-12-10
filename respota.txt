@@ -1,0 +1,14 @@
+1-
+DDL (Data Definition Language) é usada para criar a estrutura do banco, como as tabelas e o banco de dados (CREATE DATABASE, CREATE TABLE).
+DML (Data Manipulation Language) é usada para inserir, alterar ou remover dados, como os comandos
+
+2-
+As chaves estrangeiras garantem o relacionamento correto entre as tabelas, evitando erros nos dados.
+Elas impedem, por exemplo:
+Cadastrar um empréstimo para um aluno que não existe
+Cadastrar um livro com autor inexistente
+
+3-
+Esse modelo pode crescer bastante, por exemplo:
+Tabela de multas (valor, atraso, pagamento)
+Tabela de reservas de livro
